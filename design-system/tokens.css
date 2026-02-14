@@ -1,0 +1,58 @@
+/**
+ * KodNest Premium Build System — Design Tokens
+ * Single source of truth. No random values.
+ */
+
+:root {
+  /* ——— Color (max 4 in use) ——— */
+  --color-bg: #F7F6F3;
+  --color-text: #111111;
+  --color-accent: #8B0000;
+  --color-success: #3D6B4F;
+  --color-warning: #8B6914;
+
+  /* ——— Typography ——— */
+  --font-serif: "Lora", "Georgia", serif;
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+
+  --text-heading-size: 2.25rem;
+  --text-heading-weight: 600;
+  --text-heading-line: 1.25;
+  --text-heading-spacing: 0.02em;
+
+  --text-body-size: 1.0625rem;
+  --text-body-size-lg: 1.125rem;
+  --text-body-line: 1.65;
+  --text-body-max-width: 720px;
+
+  --text-small-size: 0.9375rem;
+  --text-small-line: 1.5;
+
+  /* ——— Spacing scale (only these) ——— */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+
+  /* ——— Layout ——— */
+  --layout-workspace-ratio: 70%;
+  --layout-panel-ratio: 30%;
+  --layout-topbar-height: 56px;
+  --layout-footer-min-height: 80px;
+
+  /* ——— Components ——— */
+  --radius: 6px;
+  --border-width: 1px;
+  --border-color: rgba(17, 17, 17, 0.12);
+  --input-border: rgba(17, 17, 17, 0.2);
+  --input-focus-border: var(--color-accent);
+  --input-focus-ring: 0 0 0 2px rgba(139, 0, 0, 0.15);
+
+  --transition-duration: 180ms;
+  --transition-ease: ease-in-out;
+
+  /* ——— Shadows (subtle only) ——— */
+  --shadow-none: none;
+  --shadow-focus: 0 0 0 2px rgba(139, 0, 0, 0.15);
+}

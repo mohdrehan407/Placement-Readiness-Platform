@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Notification Tracker — KodNest Premium</title>
+  <link rel="stylesheet" href="design-system/index.css" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+
+<body class="kds-page kds-app">
+  <header class="kds-app-nav">
+    <a href="#/" class="kds-app-nav__brand">Placement Readiness Platform</a>
+    <button type="button" class="kds-app-nav__toggle" aria-label="Open menu" aria-expanded="false">
+      <span class="kds-app-nav__hamburger"></span>
+    </button>
+    <nav class="kds-app-nav__links">
+      <a href="#/analysis" class="kds-app-nav__link" data-route="analysis">Analysis</a>
+      <a href="#/history" class="kds-app-nav__link" data-route="history">History</a>
+      <a href="#/dashboard" class="kds-app-nav__link" data-route="dashboard">Job Tracker</a>
+      <a href="#/saved" class="kds-app-nav__link" data-route="saved">Saved</a>
+      <a href="#/digest" class="kds-app-nav__link" data-route="digest">Digest</a>
+      <a href="#/settings" class="kds-app-nav__link" data-route="settings">Settings</a>
+      <a href="#/jt/07-test" class="kds-app-nav__link" data-route="jt/07-test">Test</a>
+      <a href="#/jt/08-ship" class="kds-app-nav__link" data-route="jt/08-ship">Ship</a>
+      <a href="#/jt/proof" class="kds-app-nav__link" data-route="jt/proof">Proof</a>
+    </nav>
+  </header>
+
+  <main id="app-content" class="kds-app-main">
+    <!-- Placeholder content rendered by router -->
+  </main>
+
+  <script src="data/jobs.js"></script>
+  <script src="router.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

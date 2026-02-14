@@ -1,0 +1,95 @@
+/**
+ * KodNest Premium Build System — Global Layout
+ * [Top Bar] → [Context Header] → [Workspace + Panel] → [Proof Footer]
+ */
+
+/* ——— Page shell ——— */
+.kds-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ——— Top Bar ——— */
+.kds-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--layout-topbar-height);
+  padding: 0 var(--space-3);
+  border-bottom: var(--border-width) solid var(--border-color);
+  background: var(--color-bg);
+  flex-shrink: 0;
+}
+
+.kds-topbar__project {
+  font-weight: 600;
+  font-size: var(--text-small-size);
+  color: var(--color-text);
+}
+
+.kds-topbar__progress {
+  font-size: var(--text-small-size);
+  color: var(--color-text);
+  opacity: 0.85;
+}
+
+.kds-topbar__status {
+  /* Badge lives here; see components */
+}
+
+/* ——— Context Header ——— */
+.kds-context-header {
+  padding: var(--space-4) var(--space-3) var(--space-3);
+  border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.kds-context-header h1 {
+  margin-bottom: var(--space-1);
+}
+
+.kds-context-subtext {
+  margin: 0;
+  color: var(--color-text);
+  opacity: 0.9;
+}
+
+/* ——— Main content area: Workspace + Panel ——— */
+.kds-main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.kds-workspace {
+  width: var(--layout-workspace-ratio);
+  padding: var(--space-3);
+  overflow: auto;
+}
+
+.kds-panel {
+  width: var(--layout-panel-ratio);
+  padding: var(--space-3);
+  border-left: var(--border-width) solid var(--border-color);
+  background: var(--color-bg);
+  overflow: auto;
+}
+
+/* ——— Proof Footer ——— */
+.kds-proof-footer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: var(--layout-footer-min-height);
+  padding: var(--space-2) var(--space-3);
+  border-top: var(--border-width) solid var(--border-color);
+  background: var(--color-bg);
+  flex-shrink: 0;
+}
+
+.kds-proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-small-size);
+}

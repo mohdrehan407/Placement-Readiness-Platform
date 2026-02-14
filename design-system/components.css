@@ -1,0 +1,202 @@
+/**
+ * KodNest Premium Build System — Components
+ * Same hover, same radius, no drop shadows, calm styling.
+ */
+
+/* ——— Buttons ——— */
+.kds-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-small-size);
+  font-weight: 500;
+  line-height: 1.4;
+  border-radius: var(--radius);
+  border: var(--border-width) solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-duration) var(--transition-ease),
+              border-color var(--transition-duration) var(--transition-ease),
+              color var(--transition-duration) var(--transition-ease);
+}
+
+.kds-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.kds-btn--primary {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+}
+
+.kds-btn--primary:hover {
+  background: #6E0000;
+  border-color: #6E0000;
+}
+
+.kds-btn--secondary {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--border-color);
+}
+
+.kds-btn--secondary:hover {
+  border-color: var(--color-text);
+  background: rgba(17, 17, 17, 0.04);
+}
+
+/* ——— Inputs ——— */
+.kds-input,
+.kds-textarea {
+  width: 100%;
+  padding: var(--space-1) var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-small-size);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: var(--border-width) solid var(--input-border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition-duration) var(--transition-ease),
+              box-shadow var(--transition-duration) var(--transition-ease);
+}
+
+.kds-input::placeholder,
+.kds-textarea::placeholder {
+  color: var(--color-text);
+  opacity: 0.5;
+}
+
+.kds-input:focus,
+.kds-textarea:focus {
+  outline: none;
+  border-color: var(--input-focus-border);
+  box-shadow: var(--input-focus-ring);
+}
+
+.kds-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* ——— Cards ——— */
+.kds-card {
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  transition: border-color var(--transition-duration) var(--transition-ease);
+}
+
+.kds-card:focus-within {
+  border-color: var(--input-focus-border);
+}
+
+/* ——— Status badge (Top Bar right) ——— */
+.kds-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-small-size);
+  font-weight: 500;
+  line-height: 1.3;
+  border-radius: var(--radius);
+  border: var(--border-width) solid var(--border-color);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.kds-badge--shipped {
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+.kds-badge--progress {
+  border-color: var(--color-warning);
+  color: var(--color-warning);
+}
+
+.kds-badge--not-started {
+  opacity: 0.75;
+}
+
+/* ——— Secondary panel: step explanation + prompt box ——— */
+.kds-panel__explanation {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-small-size);
+  line-height: 1.6;
+  color: var(--color-text);
+  opacity: 0.9;
+}
+
+.kds-prompt-box {
+  padding: var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-small-size);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2);
+}
+
+.kds-prompt-box__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+/* ——— Proof footer checklist ——— */
+.kds-proof-footer__checkbox {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.kds-proof-footer__label {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* ——— Error state ——— */
+.kds-error {
+  padding: var(--space-2);
+  font-size: var(--text-small-size);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: var(--border-width) solid var(--color-warning);
+  border-radius: var(--radius);
+}
+
+.kds-error__title {
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+.kds-error__fix {
+  margin-top: var(--space-1);
+  opacity: 0.9;
+}
+
+/* ——— Empty state ——— */
+.kds-empty {
+  padding: var(--space-4);
+  text-align: center;
+  font-size: var(--text-small-size);
+  line-height: 1.6;
+  color: var(--color-text);
+  opacity: 0.85;
+}
+
+.kds-empty__action {
+  margin-top: var(--space-2);
+}

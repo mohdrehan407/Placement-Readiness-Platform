@@ -1,0 +1,14 @@
+{
+  "name": "placement-readiness-platform",
+  "version": "1.0.0",
+  "description": "Placement Readiness Platform — KodNest Premium",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
